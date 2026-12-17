@@ -97,9 +97,101 @@
 .wa-fab:active { transform: scale(0.97); }
 @media (max-width: 1023px) {
   html, body { overflow-x: clip; }
-  .rows li { flex-wrap: wrap; gap: 6px; }
-  .rows__value { overflow-wrap: anywhere; }
+  /* Header mobile: manter apenas logo e botão hambúrguer dentro da tela, sem cortar */
+  .nav__bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .nav__logo {
+    min-width: 0;
+    flex: 1 1 auto;
+    font-size: 0.96rem;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .nav__actions { display: none !important; }
+  .nav__toggle { flex: none; margin-left: auto; }
+
+  /* Seções no mobile/tablet: altura fluida sem vazar conteúdo para a seção seguinte */
+  main > :is(section, .section):not(.hero, .section--hero):not([data-moment="photo-chapters"]),
+  footer.closing {
+    height: auto !important;
+    min-height: auto !important;
+    padding-block: 64px 48px !important;
+  }
+  main > :is(.hero, .section--hero) {
+    height: auto !important;
+    min-height: 100svh;
+    padding-top: calc(var(--nav) + 28px) !important;
+    padding-bottom: 32px !important;
+  }
+  .hero--split .hero__media {
+    flex: none !important;
+    height: auto !important;
+    aspect-ratio: 4 / 3;
+    min-height: 240px;
+    margin-top: var(--s-5);
+  }
+
+  /* Evitar que .fill (tratamentos) vaze por cima de #etapas */
+  main > :is(section, .section) > .wrap > .fill {
+    flex: none !important;
+    min-height: auto !important;
+  }
+  #tratamentos .grid.fill {
+    display: flex;
+    flex-direction: column;
+    gap: var(--s-5);
+  }
+  #tratamentos .frame--fill {
+    flex: none !important;
+    width: 100%;
+    height: auto !important;
+    aspect-ratio: 4 / 3;
+    min-height: 220px;
+  }
+
+  /* Photo-chapters: garantir espaçamento superior limpo e sem sobreposição */
+  #etapas {
+    position: relative;
+    z-index: 1;
+    background: var(--bg);
+    padding-top: 64px !important;
+  }
+
+  /* Linhas de informações: empilhar no mobile para não quebrar @instagram nem telefone */
+  .rows li {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+  }
+  .rows__value {
+    max-width: none !important;
+    width: auto;
+    text-align: left !important;
+    font-weight: 600;
+    color: var(--ink);
+    white-space: normal;
+    overflow-wrap: normal;
+    word-break: normal;
+  }
+
   .develop { height: auto; aspect-ratio: 4 / 3; margin-top: var(--s-6); }
+  #sobre .btn-row { margin-top: var(--s-5); }
+
+  /* Rodapé e botão flutuante sem tampar o texto legal */
+  footer.closing { padding-bottom: 84px !important; }
+  .wa-fab {
+    right: 14px;
+    bottom: 14px;
+    min-height: 42px;
+    padding: 0 14px;
+    font-size: 0.82rem;
+  }
 }
 </style>
 
