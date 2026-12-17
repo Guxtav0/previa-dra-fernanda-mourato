@@ -1,261 +1,352 @@
-<!DOCTYPE html>
-<html lang="pt-BR">
+<!doctype html>
+<html lang="pt-BR" data-type="service" data-radius="soft" data-buttons="arrow" data-motion>
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="robots" content="noindex, nofollow">
-  <title>Dra. Fernanda Mourato | Prévia Demonstrativa</title>
-  <meta name="description" content="Planejamento individualizado em odontologia estética, lentes e facetas em resina com foco em harmonia facial e cuidado próximo.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=DM+Sans:wght@400;500;600;700&display=swap">
-  <link rel="stylesheet" href="./assets/css/style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Dra. Fernanda Mourato: odontologia estética e facetas em resina</title>
+<meta name="description" content="Consultório da Dra. Fernanda Mourato: facetas em resina, lentes de contato dental e avaliação estética individualizada com hora marcada.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Dra. Fernanda Mourato: odontologia estética e facetas">
+<meta property="og:description" content="Atendimento individualizado em odontologia estética, facetas em resina e acompanhamento preventivo.">
+<meta name="theme-color" content="#f7f8f7">
+<meta name="site-kind" content="other">
+<meta name="page-type" content="service">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400..600&family=Hanken+Grotesk:wght@400..600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="./assets/taste/system.css">
+<link rel="stylesheet" href="./assets/taste/ui/cards.css">
+<link rel="stylesheet" href="./assets/taste/motion/motion.css">
+<link rel="stylesheet" href="./assets/taste/layout/layout.css">
+
+<style>
+:root {
+  --p-bg: #f7f8f7; --p-surface: #ecefed; --p-ink: #121513; --p-muted: #4c544f;
+  --p-accent: #1e2421; --p-accent-ink: #f7f8f7; --p-action: #1e2421; --p-action-ink: #f7f8f7;
+  --p-inv-bg: #121513; --p-inv-surface: #1f2220; --p-inv-ink: #f7f8f7; --p-inv-muted: #a6aba8;
+  --p-inv-accent: #c8d6c8; --p-inv-accent-ink: #121513; --p-inv-action: #f7f8f7; --p-inv-action-ink: #121513;
+  --font-display: "Newsreader", Georgia, serif;
+  --font-text: "Hanken Grotesk", system-ui, sans-serif;
+  --display-weight: 400;
+  --display-tracking: -0.018em;
+  --display-tracking-xl: -0.025em;
+  --ly-scale: 1.04;
+}
+.brand-avatar {
+  width: 30px;
+  height: 30px;
+  border-radius: 8px;
+  object-fit: cover;
+  border: 1px solid var(--line);
+  flex-shrink: 0;
+}
+.rows .rows__name small {
+  display: block;
+  font-weight: 400;
+  color: var(--muted);
+  font-size: var(--t-small);
+  margin-top: 4px;
+}
+.develop {
+  margin: 0;
+  border-radius: var(--r-lg);
+  overflow: hidden;
+  height: min(560px, var(--ly-fit));
+}
+.develop > img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.ponto-a-mark {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--muted);
+  font-size: var(--t-small);
+}
+.ponto-a-mark img {
+  height: 18px;
+  width: auto;
+  filter: brightness(0.15);
+}
+.wa-fab {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 45;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 46px;
+  padding: 0 18px;
+  border-radius: 999px;
+  background: #1b7f46;
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 0.88rem;
+  text-decoration: none;
+  box-shadow: 0 10px 26px rgba(18, 21, 19, 0.22);
+  transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.2s ease;
+}
+.wa-fab:hover { transform: translateY(-2px); background: #156738; }
+.wa-fab:active { transform: scale(0.97); }
+@media (max-width: 1023px) {
+  html, body { overflow-x: clip; }
+  .rows li { flex-wrap: wrap; gap: 6px; }
+  .rows__value { overflow-wrap: anywhere; }
+  .develop { height: auto; aspect-ratio: 4 / 3; margin-top: var(--s-6); }
+}
+</style>
+
+<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+<script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
+<link rel="modulepreload" href="./assets/taste/moments/moments.js">
+<link rel="modulepreload" href="./assets/taste/moments/lib.js">
+<link rel="modulepreload" href="./assets/taste/moments/photo-chapters/moment.js">
+<link rel="modulepreload" href="./assets/taste/moments/picture-develops/moment.js">
 </head>
 <body>
-  <div class="scroll-progress" aria-hidden="true"></div>
-  <div class="preview-bar">
-    <strong>Prévia Demonstrativa</strong> · Imagens ilustrativas temporárias · Modelo base: DentalPro UI Kit (Light & Dark)
-  </div>
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand" href="#inicio">
-        <img class="brand-logo" src="./assets/img/dra-fernanda-mourato.jpg" alt="Logo Dra. Fernanda Mourato" width="44" height="44">
-        <span class="brand-text">
-          <span class="brand-name">Dra. Fernanda Mourato</span>
-          <span class="brand-sub">CRO pendente de confirmação</span>
-        </span>
+<!-- type: service
+     deal: hero split, nav nav-split, close close-type, footer footer-columns, rhythm dark-band, buttons arrow, mark wordmark
+     palette: brand (#f7f8f7 / #121513 / #1e2421) — Dra. Fernanda Mourato official visual identity
+     moments: photo-chapters (#etapas), picture-develops (#sobre) -->
+
+<header class="nav nav--split">
+  <div class="wrap nav__bar">
+    <a class="skip-link" href="#top">Ir para o conteúdo</a>
+    <a class="nav__logo" href="#top">
+      <img class="brand-avatar" src="./assets/img/dra-fernanda-mourato.jpg" alt="Logo Dra. Fernanda Mourato" width="30" height="30">
+      Dra. Fernanda Mourato
+    </a>
+    <nav class="nav__links" aria-label="Principal">
+      <div class="nav__item"><a class="nav__link" href="#tratamentos">Tratamentos</a></div>
+      <div class="nav__item"><a class="nav__link" href="#etapas">Etapas</a></div>
+      <div class="nav__item"><a class="nav__link" href="#sobre">Consultório</a></div>
+      <div class="nav__item"><a class="nav__link" href="#duvidas">Dúvidas</a></div>
+      <div class="nav__item"><a class="nav__link" href="#contact">Contato</a></div>
+    </nav>
+    <div class="nav__actions">
+      <a class="btn btn--primary" href="https://wa.me/5581988021611?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20com%20a%20Dra.%20Fernanda%20Mourato." target="_blank" rel="noopener noreferrer">
+        Agendar avaliação<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg>
       </a>
-      <nav class="nav-links" aria-label="Navegação principal">
-        <a href="#tratamentos">Tratamentos</a>
-        <a href="#sobre">Sobre</a>
-        <a href="#resultados">Resultados</a>
-        <a href="#duvidas">Dúvidas</a>
-        <a href="#contato">Contato</a>
-      </nav>
-      <div class="header-actions">
-        <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false">☾ Modo Escuro</button>
-        <a class="btn btn-primary header-cta-desktop" href="https://wa.me/5581988021611?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20em%20Dra.%20Fernanda%20Mourato." target="_blank" rel="noopener noreferrer">Agendar avaliação</a>
-        <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobile-menu">☰</button>
-      </div>
     </div>
-    <div id="mobile-menu" class="mobile-menu" hidden>
-      <a href="#tratamentos">Tratamentos</a>
-      <a href="#sobre">Sobre</a>
-      <a href="#resultados">Resultados</a>
-      <a href="#duvidas">Dúvidas</a>
-      <a href="#contato">Contato</a>
-      <a class="btn btn-primary" href="https://wa.me/5581988021611?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20em%20Dra.%20Fernanda%20Mourato." target="_blank" rel="noopener noreferrer">Agendar no WhatsApp</a>
-    </div>
-  </header>  <main id="inicio">
-    <section class="hero-dentalpro">
-      <div class="container">
-        <div class="hero-dp-grid">
-          <div data-hero-anim>
-            <span class="eyebrow">Odontologia Estética & Facetas</span>
-            <h1>Estética dental com naturalidade conduzida pela Dra. Fernanda Mourato.</h1>
-            <p class="lead">Planejamento individualizado em odontologia estética, lentes e facetas em resina com foco em harmonia facial e cuidado próximo.</p>
-            <div class="hero-dp-actions">
-              <a class="btn btn-primary" href="https://wa.me/5581988021611?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20em%20Dra.%20Fernanda%20Mourato." target="_blank" rel="noopener noreferrer">Agendar avaliação</a>
-              <a class="btn btn-outline" href="#tratamentos">Ver tratamentos</a>
-            </div>
-            <div class="hero-dp-meta">
-              <span class="meta-chip">CRO pendente de confirmação</span>
-              <span class="meta-chip">Atendimento individualizado</span>
-            </div>
-          </div>
-          <div class="hero-dp-media" data-hero-anim>
-            <img src="./assets/img/dentista-retrato.jpg" alt="Imagem ilustrativa representando retrato oficial de Dra. Fernanda Mourato" width="560" height="640">
-            <div class="photo-caption"><span>Espaço reservado para retrato oficial</span><span class="tag-ilustrativa">Foto ilustrativa</span></div>
-          </div>
-        </div>
-        <div class="pillars-dp" data-reveal><div class="pillar-dp-card"><div class="pillar-dp-num">01</div><h3>Planejamento sob medida</h3><p>Cada sorriso é avaliado respeitando proporções faciais e estrutura natural.</p></div><div class="pillar-dp-card"><div class="pillar-dp-num">02</div><h3>Escuta transparente</h3><p>Etapas, possibilidades e cuidados explicados com clareza antes de iniciar.</p></div><div class="pillar-dp-card"><div class="pillar-dp-num">03</div><h3>Atendimento com hora marcada</h3><p>Consultas organizadas sem pressa para acompanhar cada detalhe clínico.</p></div></div>
-      </div>
-    </section>
-    <section id="tratamentos">
-      <div class="container">
-        <div class="section-head" data-reveal>
-          <span class="eyebrow">Cuidados Odontológicos</span>
-          <h2>Tratamentos planejados para o seu caso</h2>
-          <p class="lead">Clique em cada tratamento para ver os detalhes. Todo plano depende de avaliação clínica presencial.</p>
-        </div>
-        <div class="dp-services-wrap" data-reveal>
-          <div class="dp-acc-list">          <div class="dp-acc-item is-active" data-dp-acc data-img="./assets/img/atendimento-consulta.jpg">
-            <button class="dp-acc-trigger" type="button" aria-expanded="true"><span>Facetas em Resina</span><span>+</span></button>
-            <div class="dp-acc-panel"><div class="dp-acc-body"><p>Planejamento estético em resina composta para harmonizar forma, cor e contorno do sorriso conforme avaliação clínica.</p><a class="btn btn-primary" href="https://wa.me/5581988021611?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20sobre%20Facetas%20em%20Resina%20em%20Dra.%20Fernanda%20Mourato." target="_blank" rel="noopener noreferrer">Agendar sobre Facetas em Resina</a></div></div>
-          </div>
-          <div class="dp-acc-item" data-dp-acc data-img="./assets/img/resultado-sorriso.jpg">
-            <button class="dp-acc-trigger" type="button" aria-expanded="false"><span>Lentes de Contato Dental</span><span>+</span></button>
-            <div class="dp-acc-panel"><div class="dp-acc-body"><p>Avaliação detalhada para indicação de lâminas estéticas respeitando a estrutura dental e a naturalidade facial.</p><a class="btn btn-primary" href="https://wa.me/5581988021611?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20sobre%20Lentes%20de%20Contato%20Dental%20em%20Dra.%20Fernanda%20Mourato." target="_blank" rel="noopener noreferrer">Agendar sobre Lentes de Contato Dental</a></div></div>
-          </div>
-          <div class="dp-acc-item" data-dp-acc data-img="./assets/img/consultorio-ambiente.jpg">
-            <button class="dp-acc-trigger" type="button" aria-expanded="false"><span>Avaliação Estética Personalizada</span><span>+</span></button>
-            <div class="dp-acc-panel"><div class="dp-acc-body"><p>Consulta inicial para entender seus objetivos, avaliar saúde bucal e alinhar possibilidades reais de tratamento.</p><a class="btn btn-primary" href="https://wa.me/5581988021611?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20sobre%20Avalia%C3%A7%C3%A3o%20Est%C3%A9tica%20Personalizada%20em%20Dra.%20Fernanda%20Mourato." target="_blank" rel="noopener noreferrer">Agendar sobre Avaliação Estética Personalizada</a></div></div>
-          </div>
-          <div class="dp-acc-item" data-dp-acc data-img="./assets/img/dentista-retrato.jpg">
-            <button class="dp-acc-trigger" type="button" aria-expanded="false"><span>Manutenção e Saúde Bucal</span><span>+</span></button>
-            <div class="dp-acc-panel"><div class="dp-acc-body"><p>Acompanhamento periódico para preservar a saúde gengival e a durabilidade dos trabalhos estéticos.</p><a class="btn btn-primary" href="https://wa.me/5581988021611?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20sobre%20Manuten%C3%A7%C3%A3o%20e%20Sa%C3%BAde%20Bucal%20em%20Dra.%20Fernanda%20Mourato." target="_blank" rel="noopener noreferrer">Agendar sobre Manutenção e Saúde Bucal</a></div></div>
-          </div>
-</div>
-          <div class="dp-preview-box">
-            <img id="dp-preview-img" src="./assets/img/atendimento-consulta.jpg" alt="Imagem ilustrativa do tratamento selecionado" width="540" height="460">
-            <div class="photo-caption"><span>Prévia visual do procedimento</span><span class="tag-ilustrativa">Foto ilustrativa</span></div>
-          </div>
-        </div>
-      </div>
-    </section>
-    <section id="sobre">
-      <div class="container">
-        <div class="about-split" data-reveal>
-          <div>
-            <img src="./assets/img/consultorio-ambiente.jpg" alt="Imagem ilustrativa do consultório Dra. Fernanda Mourato" loading="lazy" width="560" height="420">
-            <div class="photo-caption"><span>Ambiente do consultório</span><span class="tag-ilustrativa">Foto ilustrativa</span></div>
-          </div>
-          <div>
-            <span class="eyebrow">Conheça a profissional · CRO pendente de confirmação</span>
-            <h2>Olhar detalhista para sorrisos harmônicos e naturais.</h2>
-            <p class="lead">O consultório da Dra. Fernanda Mourato oferece atendimento individualizado em odontologia estética, com escuta atenta e planejamento transparente antes de cada etapa.</p>
-            <div style="margin-top:1.5rem;"><a class="btn btn-primary" href="https://wa.me/5581988021611?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20em%20Dra.%20Fernanda%20Mourato." target="_blank" rel="noopener noreferrer">Falar com o consultório</a></div>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
-  <section id="resultados">
-    <div class="container">
-      <div class="section-head center" data-reveal>
-        <span class="eyebrow">Galeria de Resultados e Casos Clínicos</span>
-        <h2>Resultados pensados para parecerem naturais</h2>
-        <p class="lead">Espaço reservado para apresentar fotografias reais e resultados autorizados pelos pacientes conforme as normas do CFO.</p>
-      </div>
-      <div class="results-grid" data-reveal>
-        <article class="result-card">
-          <div class="result-media"><img src="./assets/img/resultado-sorriso.jpg" alt="Imagem ilustrativa de espaço reservado para caso clínico autorizado" loading="lazy" width="600" height="450"></div>
-          <div class="result-body">
-            <span class="tag-ilustrativa">Espaço ilustrativo</span>
-            <h3>Harmonia e naturalidade</h3>
-            <p>Espaço reservado para resultado clínico autorizado com foco em equilíbrio estético.</p>
-          </div>
-        </article>
-        <article class="result-card">
-          <div class="result-media"><img src="./assets/img/atendimento-consulta.jpg" alt="Imagem ilustrativa de espaço reservado para acompanhamento clínico" loading="lazy" width="600" height="450"></div>
-          <div class="result-body">
-            <span class="tag-ilustrativa">Espaço ilustrativo</span>
-            <h3>Planejamento individual</h3>
-            <p>Espaço reservado para apresentar etapas de cuidado e reabilitação conduzidas com acompanhamento próximo.</p>
-          </div>
-        </article>
-        <article class="result-card">
-          <div class="result-media"><img src="./assets/img/galeria-extra.jpg" alt="Imagem ilustrativa de espaço reservado para mais casos clínicos autorizados" loading="lazy" width="600" height="450"></div>
-          <div class="result-body">
-            <span class="tag-ilustrativa">Espaço ilustrativo</span>
-            <h3>Acompanhamento completo</h3>
-            <p>Na versão final, esta vitrine exibe fotografias reais do consultório e resultados autorizados pelos pacientes.</p>
-          </div>
-        </article>
-      </div>
-      <div class="results-cta" data-reveal>
-        <a class="btn btn-primary" href="https://wa.me/5581988021611?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20em%20Dra.%20Fernanda%20Mourato." target="_blank" rel="noopener noreferrer">Agendar minha avaliação no WhatsApp</a>
-      </div>
-    </div>
-  </section>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Abrir menu">
+      <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+</header>
 
-  <section id="duvidas" style="background: var(--surface);">
-    <div class="container">
-      <div class="section-head center" data-reveal>
-        <span class="eyebrow">Dúvidas Frequentes</span>
-        <h2>Informações antes da sua consulta</h2>
-      </div>
-      <div class="faq-list" data-reveal>
-        <div class="faq-item" data-faq>
-          <button class="faq-trigger" type="button" aria-expanded="false">
-            <span>Como funciona a primeira avaliação estética?</span>
-            <span class="faq-icon" aria-hidden="true">+</span>
-          </button>
-          <div class="faq-panel"><div class="faq-panel-inner">Na consulta presencial, a Dra. Fernanda analisa saúde bucal, proporções do rosto e seus objetivos para apresentar as opções mais seguras.</div></div>
+<main id="top">
+  <!-- SCREEN 1: Split Hero (clean unobstructed portrait, no floating overlay card) -->
+  <section class="hero hero--split" data-enter aria-labelledby="hero-h">
+    <div class="wrap">
+      <div class="hero-text grid hero__grid">
+        <div class="hero__text span-5">
+          <p class="hero__kicker"><span class="dot" aria-hidden="true"></span>Odontologia estética · CRO pendente de confirmação</p>
+          <h1 id="hero-h">Facetas e estética dental com naturalidade</h1>
+          <p class="hero__lead">Atendimento individualizado conduzido pela Dra. Fernanda Mourato na Av. República do Líbano, Pina, com consultas por hora marcada.</p>
+          <div class="btn-row">
+            <a class="btn btn--primary" href="https://wa.me/5581988021611?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20com%20a%20Dra.%20Fernanda%20Mourato." target="_blank" rel="noopener noreferrer">
+              Agendar avaliação<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg>
+            </a>
+            <a class="btn btn--secondary" href="#tratamentos">Ver tratamentos</a>
+          </div>
         </div>
-        <div class="faq-item" data-faq>
-          <button class="faq-trigger" type="button" aria-expanded="false">
-            <span>Todo caso tem indicação para facetas ou lentes?</span>
-            <span class="faq-icon" aria-hidden="true">+</span>
-          </button>
-          <div class="faq-panel"><div class="faq-panel-inner">Não. A indicação depende sempre de exame clínico presencial para preservar a saúde e a estrutura dos dentes.</div></div>
-        </div>
-        <div class="faq-item" data-faq>
-          <button class="faq-trigger" type="button" aria-expanded="false">
-            <span>Como agendar meu horário?</span>
-            <span class="faq-icon" aria-hidden="true">+</span>
-          </button>
-          <div class="faq-panel"><div class="faq-panel-inner">O agendamento é feito diretamente pelo WhatsApp oficial, com atendimento organizado por hora marcada.</div></div>
+        <div class="hero__media span-6 start-7">
+          <img src="./assets/img/dentista-retrato.jpg" alt="Retrato ilustrativo representando atendimento clínico odontológico" style="--ly-pos: 50% 25%" fetchpriority="high" width="1200" height="1400">
         </div>
       </div>
     </div>
   </section>
 
-  <section id="contato">
-    <div class="container">
-      <div class="section-head center" data-reveal>
-        <span class="eyebrow">Atendimento e Canais Oficiais</span>
-        <h2>Fale diretamente com o consultório</h2>
-        <p class="lead">Escolha a forma mais prática para agendar sua avaliação com hora marcada.</p>
+  <!-- SCREEN 2: Interactive Peek-List of Treatments -->
+  <section class="section" id="tratamentos" aria-labelledby="tratamentos-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="tratamentos-h">Tratamentos planejados para o seu sorriso</h2>
+        <p>Passe o cursor ou toque em um tratamento para visualizar a área clínica. Todo plano depende de avaliação presencial.</p>
       </div>
-      <div class="contact-grid" data-reveal>
-        <article class="contact-card">
-          <div>
-            <h3>WhatsApp Oficial</h3>
-            <p>(81) 98802-1611 · Confirme horários disponíveis diretamente por mensagem.</p>
-          </div>
-          <a class="btn btn-primary" href="https://wa.me/5581988021611?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20em%20Dra.%20Fernanda%20Mourato." target="_blank" rel="noopener noreferrer">Agendar pelo WhatsApp</a>
-        </article>
-        <article class="contact-card">
-          <div>
-            <h3>Como chegar</h3>
-            <p>Av. República do Líbano, 251 · Pina · Atendimento com hora marcada.</p>
-          </div>
-          <a class="btn btn-outline" href="https://www.google.com/maps/search/?api=1&query=Dra+Fernanda+Mourato+Recife" target="_blank" rel="noopener noreferrer">Abrir no Google Maps</a>
-        </article>
-        <article class="contact-card">
-          <div>
-            <h3>Instagram Oficial</h3>
-            <p>Acompanhe conteúdos e novidades em @drafernandamourato.</p>
-          </div>
-          <a class="btn btn-outline" href="https://www.instagram.com/drafernandamourato/" target="_blank" rel="noopener noreferrer">Abrir Instagram</a>
-        </article>
+      <div class="grid grid--top fill" data-peek>
+        <ul class="rows span-6">
+          <li data-peek-to="facetas" tabindex="0">
+            <span class="rows__name">Facetas em Resina<small>Harmonização de forma, cor e contorno em resina composta conforme indicação clínica.</small></span>
+            <span class="rows__value">Estética</span>
+          </li>
+          <li data-peek-to="lentes" tabindex="0">
+            <span class="rows__name">Lentes de Contato Dental<small>Avaliação criteriosa para lâminas estéticas preservando a estrutura dental natural.</small></span>
+            <span class="rows__value">Lâminas</span>
+          </li>
+          <li data-peek-to="avaliacao" tabindex="0">
+            <span class="rows__name">Avaliação Estética Personalizada<small>Consulta inicial para alinhar expectativas, examinar saúde bucal e definir etapas.</small></span>
+            <span class="rows__value">Diagnóstico</span>
+          </li>
+          <li data-peek-to="manutencao" tabindex="0">
+            <span class="rows__name">Manutenção e Saúde Bucal<small>Retornos periódicos para preservar gengivas saudáveis e durabilidade dos resultados.</small></span>
+            <span class="rows__value">Prevenção</span>
+          </li>
+        </ul>
+        <div class="frame frame--photo frame--fill span-6 start-7">
+          <img class="frame__img" data-peek-for="facetas" src="./assets/img/atendimento-consulta.jpg" alt="Imagem ilustrativa de consulta para facetas em resina" width="1000" height="750">
+          <img class="frame__img" data-peek-for="lentes" src="./assets/img/resultado-sorriso.jpg" alt="Imagem ilustrativa de sorriso natural com estética dental" width="1000" height="750" hidden>
+          <img class="frame__img" data-peek-for="avaliacao" src="./assets/img/consultorio-ambiente.jpg" alt="Imagem ilustrativa do ambiente do consultório odontológico" width="1000" height="750" hidden>
+          <img class="frame__img" data-peek-for="manutencao" src="./assets/img/galeria-extra.jpg" alt="Imagem ilustrativa de acompanhamento e manutenção preventiva" width="1000" height="750" hidden>
+        </div>
       </div>
     </div>
   </section>
 
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-grid">
-        <div class="footer-brand">
-          <img src="./assets/img/dra-fernanda-mourato.jpg" alt="Logo Dra. Fernanda Mourato" width="44" height="44" loading="lazy">
-          <div>
-            <strong>Dra. Fernanda Mourato</strong>
-            <span>Atendimento odontológico com hora marcada · CRO pendente de confirmação</span>
-          </div>
+  <!-- MOMENT 1: photo-chapters (scroll-driven visual chapters) -->
+  <section class="section" id="etapas" data-moment="photo-chapters" aria-labelledby="etapas-h">
+    <div class="wrap mo-ph">
+      <div class="mo-ph__head">
+        <h2 id="etapas-h">Como conduzimos cada etapa clínica</h2>
+        <p>Da primeira conversa ao acompanhamento de manutenção, cada decisão é explicada antes de começar.</p>
+      </div>
+      <ol class="mo-ph__list">
+        <li class="mo-ph__ch">
+          <figure class="mo-ph__pic"><img src="./assets/img/atendimento-consulta.jpg" alt="Imagem ilustrativa de avaliação odontológica detalhada" width="1200" height="800"></figure>
+          <h3>Escuta e avaliação presencial</h3>
+          <p>Analisamos saúde dental, gengival e proporções do rosto para indicar somente o que faz sentido clínico.</p>
+        </li>
+        <li class="mo-ph__ch">
+          <figure class="mo-ph__pic"><img src="./assets/img/resultado-sorriso.jpg" alt="Imagem ilustrativa de harmonia e naturalidade no sorriso" width="1200" height="800"></figure>
+          <h3>Planejamento com naturalidade</h3>
+          <p>Espaço reservado para casos reais autorizados pelos pacientes conforme as normas do CFO na versão final.</p>
+        </li>
+        <li class="mo-ph__ch">
+          <figure class="mo-ph__pic"><img src="./assets/img/galeria-extra.jpg" alt="Imagem ilustrativa de acompanhamento periódico no consultório" width="1200" height="800"></figure>
+          <h3>Acompanhamento de longo prazo</h3>
+          <p>Consultas periódicas de revisão para manter conforto funcional e longevidade do trabalho estético.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- MOMENT 2: picture-develops (film look) + About Dra. Fernanda -->
+  <section class="section" id="sobre" aria-labelledby="sobre-h">
+    <div class="wrap grid grid--top">
+      <div class="span-6">
+        <div class="section-head">
+          <h2 id="sobre-h">Dra. Fernanda Mourato</h2>
+          <p>Atendimento individualizado em odontologia estética, com olhar detalhista e transparência antes de cada procedimento.</p>
         </div>
-        <div class="footer-links">
-          <a href="#tratamentos">Tratamentos</a>
-          <a href="#sobre">Sobre</a>
-          <a href="#resultados">Resultados</a>
-          <a href="#contato">Contato</a>
-          <a href="./politica-de-privacidade.html">Política de Privacidade</a>
+        <ul class="rows">
+          <li><span class="rows__name">Registro profissional<small>Exibição obrigatória para profissional liberal individual</small></span><span class="rows__value">CRO pendente</span></li>
+          <li><span class="rows__name">Consultório<small>Av. República do Líbano, 251 · Pina</small></span><span class="rows__value">Hora marcada</span></li>
+          <li><span class="rows__name">WhatsApp oficial<small>Confirme horários disponíveis diretamente por mensagem</small></span><span class="rows__value">(81) 98802-1611</span></li>
+          <li><span class="rows__name">Instagram oficial<small>Conteúdos e rotina clínica no perfil verificado</small></span><span class="rows__value">@drafernandamourato</span></li>
+        </ul>
+        <div class="btn-row">
+          <a class="btn btn--primary" href="https://wa.me/5581988021611?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20com%20a%20Dra.%20Fernanda%20Mourato." target="_blank" rel="noopener noreferrer">
+            Agendar avaliação<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg>
+          </a>
+          <a class="btn btn--secondary" href="https://www.instagram.com/drafernandamourato/" target="_blank" rel="noopener noreferrer">Abrir Instagram</a>
         </div>
       </div>
-      <div class="footer-bottom">
-        <span>© 2026 Dra. Fernanda Mourato. Prévia demonstrativa — imagens ilustrativas sujeitas a substituição por fotos oficiais autorizadas.</span>
-        <span class="ponto-a-credit">
+      <figure class="develop span-6 start-7" data-moment="picture-develops">
+        <img src="./assets/img/consultorio-ambiente.jpg" alt="Imagem ilustrativa do espaço do consultório da Dra. Fernanda Mourato" width="1200" height="840" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <!-- DARK BAND: Open FAQ (all answers visible, per design-taste-frontend) -->
+  <section class="section ground-inverse" id="duvidas" aria-labelledby="duvidas-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="duvidas-h">Dúvidas antes da primeira consulta</h2>
+        <p>Respostas diretas sobre como funciona a avaliação e o agendamento.</p>
+      </div>
+      <div class="faq">
+        <div class="faq__item">
+          <h3>Como funciona a avaliação estética inicial?</h3>
+          <p>Na consulta presencial, a Dra. Fernanda examina a saúde dental e gengival, avalia proporções faciais e apresenta as opções viáveis para o seu caso.</p>
+        </div>
+        <div class="faq__item">
+          <h3>Todo paciente tem indicação para facetas ou lentes?</h3>
+          <p>Não. A indicação depende sempre de exame clínico presencial para respeitar a estrutura natural dos dentes e priorizar saúde bucal.</p>
+        </div>
+        <div class="faq__item">
+          <h3>Como faço para agendar meu horário?</h3>
+          <p>O agendamento é realizado diretamente pelo WhatsApp oficial (81) 98802-1611, com atendimento organizado por hora marcada.</p>
+        </div>
+        <div class="faq__item">
+          <h3>Onde fica localizado o consultório?</h3>
+          <p>Na Av. República do Líbano, 251, bairro do Pina. O botão de rota no rodapé abre o endereço diretamente no Google Maps.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- CLOSING + FOOTER COLUMNS -->
+<footer class="footer closing" id="contact" aria-labelledby="close-h">
+  <div class="wrap">
+    <div class="closing__cta close--type">
+      <div class="section-head">
+        <h2 id="close-h">Agende sua avaliação presencial</h2>
+        <p>Atendimento individualizado com hora marcada. Fale diretamente pelo WhatsApp oficial para verificar horários.</p>
+      </div>
+      <a class="btn btn--primary btn--xl btn--wide" href="https://wa.me/5581988021611?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20com%20a%20Dra.%20Fernanda%20Mourato." target="_blank" rel="noopener noreferrer">
+        Agendar avaliação<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg>
+      </a>
+    </div>
+    <div class="closing__links">
+      <div class="grid">
+        <div class="span-4 stack-4">
+          <a class="nav__logo" href="#top">
+            <img class="brand-avatar" src="./assets/img/dra-fernanda-mourato.jpg" alt="Logo Dra. Fernanda Mourato" width="30" height="30" loading="lazy">
+            Dra. Fernanda Mourato
+          </a>
+          <p class="footer__lede">Odontologia estética e facetas em resina · CRO pendente de confirmação.</p>
+        </div>
+        <div class="span-2 footer__col">
+          <h3>Navegação</h3>
+          <ul>
+            <li><a href="#tratamentos">Tratamentos</a></li>
+            <li><a href="#etapas">Etapas</a></li>
+            <li><a href="#sobre">Consultório</a></li>
+            <li><a href="#duvidas">Dúvidas</a></li>
+          </ul>
+        </div>
+        <div class="span-3 footer__col">
+          <h3>Canais oficiais</h3>
+          <ul>
+            <li><a href="https://wa.me/5581988021611?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20com%20a%20Dra.%20Fernanda%20Mourato." target="_blank" rel="noopener noreferrer">WhatsApp (81) 98802-1611</a></li>
+            <li><a href="https://www.instagram.com/drafernandamourato/" target="_blank" rel="noopener noreferrer">Instagram @drafernandamourato</a></li>
+            <li><a href="https://www.google.com/maps/search/?api=1&query=Dra+Fernanda+Mourato+Recife" target="_blank" rel="noopener noreferrer">Abrir no Google Maps</a></li>
+          </ul>
+        </div>
+        <div class="span-3 footer__col">
+          <h3>Consultório</h3>
+          <ul>
+            <li>Av. República do Líbano, 251 · Pina</li>
+            <li>Atendimento com hora marcada</li>
+            <li><a href="./politica-de-privacidade.html">Política de Privacidade</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__legal">
+        <span>&copy; 2026 Dra. Fernanda Mourato · Prévia demonstrativa com fotografias ilustrativas via Unsplash (sujeitas a substituição por fotos oficiais autorizadas).</span>
+        <span class="ponto-a-mark">
           <span>Desenvolvido por</span>
-          <img src="./assets/img/ponto-a.svg" alt="Ponto A Soluções Digitais" height="20">
+          <img src="./assets/img/ponto-a.svg" alt="Ponto A Soluções Digitais" height="18">
         </span>
       </div>
     </div>
-  </footer>
+  </div>
+</footer>
 
-  <a class="wa-float" href="https://wa.me/5581988021611?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20em%20Dra.%20Fernanda%20Mourato." target="_blank" rel="noopener noreferrer" aria-label="Agendar avaliação pelo WhatsApp">
-    <span>WhatsApp</span>
-  </a>
-  <script src="./assets/vendor/gsap.min.js" defer></script>
-  <script src="./assets/vendor/ScrollTrigger.min.js" defer></script>
-  <script src="./assets/js/main.js" defer></script>
+<a class="wa-fab" href="https://wa.me/5581988021611?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20com%20a%20Dra.%20Fernanda%20Mourato." target="_blank" rel="noopener noreferrer" aria-label="Agendar avaliação pelo WhatsApp">
+  WhatsApp
+</a>
+
+<script type="module" src="./assets/taste/system.js"></script>
+<script type="module" src="./assets/taste/motion/motion.js"></script>
+<script type="module" src="./assets/taste/layout/layout.js"></script>
 </body>
 </html>
